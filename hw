@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="app"> </div>
+
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+
+    <!-- <script type="text/babel">
+
+        const me=
+        {
+            name:"Kira",
+            surname: "Osipova",
+            Age:17,
+            Email:"KiraOsipova6@gmail.com"
+        }
+        
+        const divstyle={
+            backgroundColor:"aqua",
+            border:'2px solid black',
+            borderRadius:'20px',
+            width:'300px',
+            fontFamily:'Verdana'  ,
+            marginLeft:'10px',
+            padding:'10px'        
+        }
+
+        const div = document.getElementById("app"); // достали блок
+        const Root = ReactDOM.createRoot(div);// сделали корнем
+        Root.render(
+            <div style={divstyle}>
+                <p>Name: {obj.name}</p>
+                <p>Surname: {obj.surname}</p>
+                <p>Age: {obj.Age}</p>
+                <p>Email: {obj.Email}</p>
+            </div>
+        
+        
+        ) // монтируем элемент в блок app!!!
+    </script> -->
+
+<script type="text/babel">
+
+const city = {
+    city:'Odessa',
+    Author:'Jefry Richter',
+    Genre:'Education',
+    Pages: 900,
+    Description:'Отличный справочник по Платформе .NET!',
+    Image: '/1.jpg'
+};
+
+const StyleObj={
+    color:'black',
+    backgroundColor: 'beige',
+    border:'2px solid black',
+    marginLeft:'10px',
+    width:'300px' 
+};
+
+const styleImg={
+    width:'200px',
+    height:'300px'
+    
+}
+const div = document.getElementById("app");
+
+const Root = ReactDOM.createRoot(div);
+
+Root.render(
+    <div style={StyleObj}>
+        <div>
+          <img src= {Book.Image} style={styleImg}/>
+         </div>
+         <div>
+            <p>{Book.BookName}</p>
+            <p>{Book.Author}</p>
+            <p>{Book.Genre}</p>
+            <p>{Book.Pages}</p>
+            <p>{Book.Description}</p>
+         </div>           
+    </div>    
+);
+</script>
+
+</body>
+</html>
